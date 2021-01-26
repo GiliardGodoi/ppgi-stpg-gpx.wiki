@@ -2,13 +2,14 @@
 ## January
 
 ### To-do list!
-- [ ] Add a crossover probability for binary representation!
-- [ ] Pass a function to calculate the individuals' weight (like a normalization function)
+- [X] Add a crossover probability for binary representation!
+- [X] ~Pass a function to calculate the individuals' weight (like a normalization function)~ Normalization as an Evolution Step.
+- [X] ~Refact evaluation method for binary: normalize population and update best inside evaluation;~ Refact binary chromosome evaluation;
 - [ ] ~In the selection step, instead of returning a selected population, we could return a generator function. 
       And the selected individual would be known in the crossover step.~
 - [ ] ~Considering the last item, we could use the `offspring_generator` in the crossover method.~
-- [ ] Refact evaluation method for binary: normalize population and update best inside evaluation;
 - [ ] Persist best solution found
+- [ ] Edge set representation. Starting a new branch here! 
 - [ ] Refact the method PrimRST
 - [ ] Refact the method KruskalRST
 - [ ] Implement RandomWalkRST

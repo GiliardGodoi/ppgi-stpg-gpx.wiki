@@ -1,7 +1,7 @@
 ## Indice
 
-    [January](#january)
-    [February](#february)
+1. [January](#january)
+2. [February](#february)
 
 
 ## January

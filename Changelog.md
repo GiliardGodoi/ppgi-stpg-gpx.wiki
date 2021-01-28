@@ -9,9 +9,9 @@
       And the selected individual would be known in the crossover step.~
 - [ ] ~Considering the last item, we could use the `offspring_generator` in the crossover method.~
 - [ ] Persist best solution found
-- [ ] Edge set representation. Starting a new branch here! 
-- [ ] Refact the method PrimRST
-- [ ] Refact the method KruskalRST
+- [x] Edge set representation. Starting a new branch here! 
+- [x] Refact the method PrimRST
+- [x] Refact the method KruskalRST
 - [ ] Implement RandomWalkRST
 - [ ] Implement mutation operator based on:
     - [ ] Random descent

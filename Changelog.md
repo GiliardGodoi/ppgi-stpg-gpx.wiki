@@ -10,9 +10,17 @@
 - [ ] ~Considering the last item, we could use the `offspring_generator` in the crossover method.~
 - [ ] Persist best solution found
 - [x] Edge set representation. Starting a new branch here! 
-- [x] Refact the method PrimRST
-- [x] Refact the method KruskalRST
-- [ ] Implement RandomWalkRST
+- [x] Generate individual like PrimRST
+- [x] Generate individual like KruskalRST
+- [x] Generate individual like RandomWalkRST
+- [ ] Crossover PrimRST based
+- [ ] Crossover KruskalRST based
+- [ ] Crossover RandomWalkRST
+- [ ] Edgeset strategies for Mutation:
+    - [ ] Insert an edge and remove another
+    - [ ] Remove an edge and reconnect components
+ 
+## February
 - [ ] Implement mutation operator based on:
     - [ ] Random descent
     - [ ] Random jump
